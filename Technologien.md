@@ -9,3 +9,9 @@
 
 # VPN
 >TODO
+
+# OTR
+>TODO
+
+# ZRTP
+>TODO
