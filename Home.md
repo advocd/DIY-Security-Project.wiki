@@ -9,7 +9,7 @@ Es waren so viele Fragen und Ideen im Raum, dass ich mir dachte, es wäre der ri
 * Alternativen aufzuzeigen
 * leicht verständliche Unterstützung für Anwender_innen 
 
-
+|[Kommunikation](https://github.com/advocd/DIY-Security-Project/wiki/Kommunikation)|[][Infrastruktur]|
 ## Motivation
 > TODO
 
