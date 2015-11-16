@@ -3,6 +3,7 @@
 * [Infrastruktur](https://github.com/advocd/DIY-Security-Project/wiki/Infrastruktur)
 * [Kommunikation] (https://github.com/advocd/DIY-Security-Project/wiki/Kommunikation)  
   * [Jitsi - Messenger und Videochat](https://github.com/advocd/DIY-Security-Project/wiki/Jitsi)
+  * [Email-Verschlüsselung](https://github.com/advocd/DIY-Security-Project/wiki/Email-Verschl%C3%BCsselung)
 * [Technologien] (https://github.com/advocd/DIY-Security-Project/wiki/Technologien)
   * Basics:
     * [Wie funktioniert das Internet](https://github.com/advocd/DIY-Security-Project/wiki/Internet)
