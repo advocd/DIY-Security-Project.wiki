@@ -16,8 +16,3 @@ Es waren so viele Fragen und Ideen im Raum, dass ich mir dachte, es wäre der ri
 * [Technologien] (https://github.com/advocd/DIY-Security-Project/wiki/Technologien)
 * [coming next](https://github.com/advocd/DIY-Security-Project/wiki/coming-next)
 
-## Wünsche und Anregungen
-> TODO
-
-## Technologien
-> TODO
