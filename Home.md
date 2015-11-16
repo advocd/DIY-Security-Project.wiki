@@ -3,7 +3,7 @@
 
 Die Idee zu diesem Projekt ist auf der [VeWe15](https://vewe.oeh.ac.at/), eine Veranstaltung der [ÖH](https://www.oeh.ac.at/) entstanden. Nachdem ich mich kurzerhand entschieden habe ein CryptoCafe als Workspace abzuhalten. Wobei ich so positiv Überrascht war über die Neugier und Motivation der anwesenden Personen. 
 
-Es waren so viele Fragen und Ideen im Raum, dass ich mir dachte, es wäre der richtige Zeitpunkt ein Dokumentation oder besser gesagt eine Hilfestellung zu initialisieren. 
+Es waren so viele Fragen und Ideen im Raum, dass ich mir dachte, es wäre der richtige Zeitpunkt ein Dokumentation oder besser gesagt eine Hilfestellung zu initialisieren die einfach zu verstehen ist. 
 
 **(aktuelle) Ziele des Projektes sind:**
 * Sensibilisieren 
