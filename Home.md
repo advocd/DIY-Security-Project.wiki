@@ -16,3 +16,9 @@ Es waren so viele Fragen und Ideen im Raum, dass ich mir dachte, es wäre der ri
 * [Technologien] (https://github.com/advocd/DIY-Security-Project/wiki/Technologien)
 * [coming next](https://github.com/advocd/DIY-Security-Project/wiki/coming-next)
 
+### Fertiggestellte Inhalte
+  * 17 Nov 15
+    * [Kommunikation - Jitsi](https://github.com/advocd/DIY-Security-Project/wiki/Jitsi)
+  * 16 Nov 15
+    * Grundgerüst des Wikis
+
